@@ -1,4 +1,4 @@
-#!/bin/bash​
+#!/bin/bash
 echo "Build Started"
 mkdir -p output
 echo "Build number : $BUILD_NUMBER"> output/build-info.txt
